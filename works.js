@@ -36,5 +36,11 @@ const WORKS = [
     tag: "Environment",
     desc: "Desk by a rainy window: lighting, materials and atmosphere."
   },
+  {
+    imgs: ["images/Ring-1.png"],
+    title: "Diamond Ring",
+    tag: "Jewelry",
+    desc: "Solitaire diamond ring: realistic refraction, warm studio lighting."
+  },
   // ADD NEW WORKS ABOVE THIS LINE
 ];
